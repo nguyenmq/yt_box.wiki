@@ -1,3 +1,6 @@
+# RPC Messages
+All RPC messages are JSON strings that at minimum require a 'cmd' object.These messages are sent between the frontend Flask application and the backend queue manager.
+
 ## Commands
 Available commands
 ```
