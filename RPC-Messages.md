@@ -11,6 +11,7 @@ CMD_REQ_NOW_PLY         // request now playing video
 CMD_REQ_ADD_USER        // remote requests to add user to server
 
 // Responses
+CMD_RSP_ADD_VIDEO       // response to adding a video
 CMD_RSP_QUEUE           // response to queue request
 CMD_RSP_NOW_PLY         // response to now playing request
 ```
@@ -21,6 +22,20 @@ Remote submits a youtube link to the server
 {
     "cmd" : "CMD_REQ_ADD_VIDEO",
     "link" : "<video link>"
+}
+```
+
+## Repond Add Video
+Server responds to the adder of a video link
+```
+{
+    "cmd" : "CMD_RSP_ADD_VIDEO",
+    "videos" : [
+        {
+            "name" : "<video name>",
+            "id" : "<youtube id>"
+        }
+    ]
 }
 ```
 
