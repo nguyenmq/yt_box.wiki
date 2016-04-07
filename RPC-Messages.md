@@ -74,6 +74,7 @@ Server responds to the now playing request
 ```
 {
     "cmd" : "CMD_RSP_NOW_PLY",
+    "username" : "<name of submitter>",
     "video" : {
         "name" : "<video name>",
         "id" : "<youtube id>"
